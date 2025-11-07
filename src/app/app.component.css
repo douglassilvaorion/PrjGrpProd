@@ -1,0 +1,11 @@
+/*Menu Principal*/
+po-menu {
+  --color: #b4e2fd;
+  --background-color: #2c3739;
+  --color-menu-color-menu-item-text: ##b4e2fd;
+}   
+
+/*Título da barra de esquerda*/
+.po-font-title {
+  color: #b4e2fd;
+}
